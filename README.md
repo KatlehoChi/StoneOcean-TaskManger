@@ -13,7 +13,7 @@ Organize your tasks with style, precision, and a touch of anime flair.
 - **Kanban Board** (Drag-and-drop tasks between To Do, In Progress, Done)
 - **JoJo Theme** (Stone Ocean-inspired design and name)
 - **Dark Mode Toggle**
-- **Deadline Reminders** (optional extra feature)
+- **Deadline Reminders** (optional extra feature).
 
 ---
 
